@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://steadfoldtechnologies.com/sitemap.xml
